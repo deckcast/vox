@@ -29,6 +29,7 @@
     },
     "openssl",
     "stb",
+    "taglib",
     "xxhash",
     "zlib"
   ]
