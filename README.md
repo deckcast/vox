@@ -1,1 +1,9 @@
-# vox
+# DeckCast Vox
+
+DeckCast Vox is the karaoke program of the DeckCast suite. This first version controls the screens of the room: the staff adds a screen with the code that it shows, selects what each screen shows, and sends messages to the guests. The songs, the singers and the player come next. It runs on Windows, Linux and macOS.
+
+Vox is free software under the [GNU GPL, version 3 or later](LICENSE).
+
+![The screens in the room](docs/images/screens-dark.png)
+
+For the details, read [docs/](docs/README.md). For the plan, read [docs/roadmap.md](docs/roadmap.md).
