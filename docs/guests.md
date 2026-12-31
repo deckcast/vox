@@ -1,6 +1,6 @@
 # The night and the guests
 
-Guests open a page of Vox on a phone. They need no app and no account. In this version, they can send a message to the screens. You approve each message first.
+Guests open a page of Vox on a phone. They need no app and no account. In this version, they can play the [quiz](quiz.md) and send a message to the screens. You approve each message first.
 
 ## Plan the night
 

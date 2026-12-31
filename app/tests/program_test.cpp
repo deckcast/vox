@@ -35,10 +35,12 @@ TEST(Program, OpensTheWindow) {
     services.nights = venue::NightStore::open(db::Config{}, "vox").value();
     services.phones = {venue::GuestStore::open(db::Config{}, "vox").value(),
                        library::RequestStore::open(db::Config{}, "floor", "vox").value()};
+    services.quiz = venue::QuizStore::open(db::Config{}, "vox").value();
     const venue_ui::VenueWindow window(root, [](const std::function<void()>& /*task*/) {}, program_info(), services);
     EXPECT_EQ(window.problems(), std::vector<std::string>{});
     EXPECT_NE(window.night_page(), nullptr);
     EXPECT_NE(window.guest_page(), nullptr);
+    EXPECT_NE(window.quiz_page(), nullptr);
     EXPECT_NE(window.screens_page(), nullptr);
 }
 
